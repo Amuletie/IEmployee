@@ -1,0 +1,8 @@
+C:\Users\PC user\source\repos\IEmployee\IEmployee\obj\Debug\IEmployee.csproj.AssemblyReference.cache
+C:\Users\PC user\source\repos\IEmployee\IEmployee\obj\Debug\IEmployee.csproj.CoreCompileInputs.cache
+C:\Users\PC user\source\repos\IEmployee\IEmployee\bin\Debug\IEmployee.exe.config
+C:\Users\PC user\source\repos\IEmployee\IEmployee\bin\Debug\IEmployee.exe
+C:\Users\PC user\source\repos\IEmployee\IEmployee\bin\Debug\IEmployee.pdb
+C:\Users\PC user\source\repos\IEmployee\IEmployee\obj\Debug\IEmployee.exe
+C:\Users\PC user\source\repos\IEmployee\IEmployee\obj\Debug\IEmployee.pdb
+C:\Users\PC user\source\repos\IEmployee\IEmployee\obj\Debug\IEmployee.exe.config
